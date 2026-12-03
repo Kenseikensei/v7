@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "glassbot",
+  "version": "${version}",
+  "name": "GlassBot",
+  "description": "Automatically buys glass from villagers, restocks emeralds, eats and deposits glass.",
+  "environment": "client",
+  "entrypoints": { "client": [ "net.glassbot.GlassBotClient" ] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
